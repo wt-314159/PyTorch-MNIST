@@ -1,0 +1,24 @@
+{
+    "name": "PyTorch ROCm ML devcontainer",
+    "image": "rocm-pytorch-ml:custom",
+    "runArgs": [
+        "--device=/dev/kfd",
+        "--device=/dev/dri",
+        "--group-add=video",
+        "--ipc=host",
+        "--shm-size=16G"
+    ],
+    "remoteUser": "root",
+
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-python.python",
+                "ms-toolsai.jupyter",
+                "ms-toolsai.jupyter-keymap",
+                "ms-toolsai.jupyter-renderers",
+                "ms-azuretools.vscode-docker"
+            ]
+        }
+    }
+}
